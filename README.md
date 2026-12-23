@@ -1,11 +1,8 @@
 # Autonomous Multi-Agent E-Commerce SEO System
 
-https://github.com/user-attachments/assets/0bee843b-0fc8-404c-a333-dcd94faeaa4a
-
 ## 🎥 Architecture Walkthrough & Design Decisions (Demo Video)
 
-## 📸 Live CLI & Audit Preview
-
+https://github.com/user-attachments/assets/0bee843b-0fc8-404c-a333-dcd94faeaa4a
 
 An end-to-end, self-correcting multi-agent SEO and marketplace growth pipeline built with **Python**, **LangGraph**, **LLMs (Gemini / OpenAI)**, and **WooCommerce API**.
 
