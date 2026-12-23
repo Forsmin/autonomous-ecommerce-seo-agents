@@ -4,6 +4,17 @@
 
 https://github.com/user-attachments/assets/0bee843b-0fc8-404c-a333-dcd94faeaa4a
 
+## 📸 Live CLI, Audit & Production Preview
+
+### 1. Autonomous Pipeline Configuration & Execution
+![CLI Configuration & Execution](https://github.com)
+
+### 2. QA Critic Rubric Scorecard (Self-Correction Loop)
+![QA Critic Rubric](https://github.com)
+
+### 3. Live WooCommerce Deployment (Generated Copy, Internal Links & FAQ)
+![Live WooCommerce Output](https://github.com)
+
 An end-to-end, self-correcting multi-agent SEO and marketplace growth pipeline built with **Python**, **LangGraph**, **LLMs (Gemini / OpenAI)**, and **WooCommerce API**.
 
 Designed to automate technical SEO, content generation, internal linking, Google Search Console (GSC) opportunity discovery, and price-comparison marketplace feeds (Torob & Emalls). *(Currently deployed on a high-volume Persian fashion store, easily adaptable to any language via prompt configuration).* 
