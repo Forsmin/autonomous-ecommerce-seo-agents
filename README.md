@@ -3,10 +3,8 @@
 https://github.com/user-attachments/assets/0bee843b-0fc8-404c-a333-dcd94faeaa4a
 
 ## 🎥 Architecture Walkthrough & Design Decisions (Demo Video)
-(لینک ویدیوی آپلودشده اینجا قرار می‌گیرد)
 
 ## 📸 Live CLI & Audit Preview
-(تصاویر اسکرین‌شات اینجا قرار می‌گیرند)
 
 
 An end-to-end, self-correcting multi-agent SEO and marketplace growth pipeline built with **Python**, **LangGraph**, **LLMs (Gemini / OpenAI)**, and **WooCommerce API**.
