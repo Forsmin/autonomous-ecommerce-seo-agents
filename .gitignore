@@ -1,0 +1,9 @@
+.env
+*.json
+!package.json
+.venv/
+__pycache__/
+*.bak*
+outputs/
+reports/
+logs/
