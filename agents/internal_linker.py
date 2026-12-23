@@ -521,6 +521,8 @@ def select_internal_links(
     links: list[InternalLink] = []
     seen: set[str] = {target_norm}
     for score, node in candidates:
+        if score < 1.5:
+            continue
         node_url = normalize_url(node.url)
         if node_url in seen:
             continue

@@ -31,7 +31,7 @@ class LLMOutputError(LLMError):
     """The model did not return a valid object for the requested schema."""
 
 
-def get_chat_model(settings: Settings, temperature: float):
+def get_chat_model(settings: Settings, temperature: float, agent_name: str = "agent"):
     """Build a `ChatOpenAI` client pointed at the configured provider."""
     api_key = settings.resolved_llm_key()
     if not api_key:
@@ -108,7 +108,7 @@ def invoke_structured(
       1. Native structured output (`with_structured_output`).
       2. Plain completion with a JSON-only instruction, then Pydantic validation.
     """
-    llm = get_chat_model(settings, temperature)
+    llm = get_chat_model(settings, temperature, agent_name=agent_name)
     messages = [("system", system_prompt), ("human", user_prompt)]
 
     structured_error: Exception | None = None

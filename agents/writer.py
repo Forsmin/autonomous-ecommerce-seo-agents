@@ -163,6 +163,7 @@ def _build_user_prompt(
         sections.append("## پیش‌نویس قبلی\n" + to_json(draft_digest(previous)))
 
     sections.append(
+        ("## قانون طراحی مینیمال دسته‌بندی\nاین صفحه یک دسته‌بندی فروشگاهی است. برای حفظ زیبایی ویترین فروشگاه، فقط یک پاراگراف کوتاه و شیک (۲ تا ۳ خط، حدود ۶۰ تا ۱۱۰ کلمه) در category_description بنویس، sizing_and_fabric_tips را خالی بگذار و از تیترهای طولانی خودداری کن." if page_type == "category" else "") +
         "## وظیفه\nخروجی DraftContent را مطابق قواعد سیستم و بریف تولید کن. "
         "متن بدنه را در قالب Markdown با تیترهای ## و ### بنویس و بخش راهنمای سایز و جنس پارچه را جداگانه در sizing_and_fabric_tips بگذار."
     )

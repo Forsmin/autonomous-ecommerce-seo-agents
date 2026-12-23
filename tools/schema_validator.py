@@ -360,7 +360,9 @@ def run_hard_checks(
         failures.append("کلیدواژه اصلی در ۱۰۰ کلمهٔ اول بدنه نیامده است.")
 
     headings = extract_markdown_headings(body_markdown)
-    if len(headings) < 2:
+    if page and page.page_type == "category":
+        pass
+    elif len(headings) < 2:
         failures.append("ساختار عنوان‌بندی بدنه ناکافی است؛ حداقل دو تیتر H2/H3 لازم است.")
     elif not has_heading_with_keyword(body_markdown, keyword):
         failures.append("کلیدواژه اصلی در هیچ‌یک از تیترهای H2/H3 بدنه نیامده است.")
@@ -396,7 +398,7 @@ def run_hard_checks(
 
     # ---- Content completeness ------------------------------------------------
     recommended_words = brief.recommended_word_count if brief else 600
-    min_words = max(150, int(recommended_words * settings.completeness_min_ratio))
+    min_words = 45 if (page and page.page_type == "category") else max(150, int(recommended_words * settings.completeness_min_ratio))
     if body_words < min_words:
         failures.append(
             f"تعداد کلمات بدنه ({body_words}) کمتر از حداقل لازم ({min_words} کلمه) برای پوشش محتوای رقبا است."
