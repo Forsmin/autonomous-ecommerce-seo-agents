@@ -126,6 +126,8 @@ def _seo_meta_dict(payload: SEOUpdatePayload) -> dict[str, str]:
         "_yoast_wpseo_metadesc": payload.meta_description,
         "rank_math_title": payload.meta_title,
         "rank_math_description": payload.meta_description,
+        "_yoast_wpseo_focuskw": payload.keyword,
+        "rank_math_focus_keyword": payload.keyword,
         "_fashionpoosh_jsonld": json.dumps(payload.json_ld, ensure_ascii=False),
         "_fashionpoosh_seo_meta": json.dumps(seo_meta, ensure_ascii=False),
     }
